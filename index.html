@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="부산 기장군(기장읍·일광·정관·장안·철마) 거점 청소업체 빛내드림. 입주청소·이사청소·상가청소·정기관리. 독일산 친환경 세제, 사전 협의 없는 추가금 없음, 당근 4.9·짐싸 5.0 실제 후기. 부산 전 지역·양산·울산 출동.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="빛내드림 · 기장 입주청소 · 부산 전 지역 출동">
+<meta property="og:description" content="기장 거점 · 부산 16개 구·군 출동. 입주·이사·상가·정기청소. 독일산 친환경 세제, 사전 협의 없는 추가금 없음, 당근 4.9·짐싸 5.0 실제 후기.">
+<meta property="og:image" content="https://thqhfk51-cell.github.io/hero.jpg">
+<link rel="canonical" href="https://thqhfk51-cell.github.io/">
+<title>빛내드림 · 기장 입주청소 · 부산 전 지역 출동</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "빛내드림",
+  "alternateName": "빛내드림부부청소",
+  "url": "https://thqhfk51-cell.github.io/",
+  "description": "부산 기장군 거점 입주청소·이사청소·상가청소·정기관리 전문업체. 부산 전 지역 및 양산·울산 출동.",
+  "telephone": "+82-10-4614-1109",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "기장대로 495",
+    "addressLocality": "기장군 기장읍",
+    "addressRegion": "부산광역시",
+    "postalCode": "46072",
+    "addressCountry": "KR"
+  },
+  "areaServed": [
+    "부산광역시 기장군", "기장읍", "일광읍", "정관읍", "장안읍", "철마면",
+    "해운대구", "수영구", "남구", "금정구", "동래구", "연제구", "부산진구",
+    "강서구", "사상구", "사하구", "북구", "서구", "동구", "중구", "영도구",
+    "양산시", "울산광역시"
+  ],
+  "sameAs": [
+    "https://www.daangn.com/kr/local-profile/18903214/",
+    "https://www.zimssa.com/partner-profile-detail/11811"
+  ]
+}
+</script>
+<style>
+  /*
+    Visual direction (3 candidates):
+    1) Architectural glass & sunlit tile showroom (bright cool white, slate-navy steel frames, crisp sky-blue water reflection)
+    2) Warm linen home brochure (cream paper, serif type)
+    3) High-contrast dark detailing garage (charcoal, neon yellow)
+    -> Chosen: #1 Architectural glass & sunlit tile showroom.
+       Fits "빛내드림" cleaning brand like spotless windows after move-in cleaning:
+       cool porcelain ground (#F7F9FC), pure white glass panels (#FFFFFF), deep slate-navy ink (#0F2238),
+       and crisp clear-sky blue accent (#0A7AE5).
+  */
+  :root {
+    --bg: #F6F8FB;
+    --surface: #FFFFFF;
+    --ink: #0F2238;
+    --ink-soft: #4A5B6E;
+    --ink-mute: #6B7B8C;
+    --accent: #0A7AE5;
+    --accent-dark: #075EB3;
+    --accent-tint: #EAF3FD;
+    --line: #E2E8F0;
+    --ok: #0E8A5F;
+    --ok-tint: #E8F7F1;
+    --radius: 16px;
+    --font-display: 'Do Hyeon', 'Pretendard', sans-serif;
+    --font-body: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0C1520;
+      --surface: #132030;
+      --ink: #F2F6FA;
+      --ink-soft: #C4D0DD;
+      --ink-mute: #93A4B7;
+      --accent: #4DA3FF;
+      --accent-dark: #2C87EB;
+      --accent-tint: #152D48;
+      --line: #23354A;
+      --ok: #3DD59E;
+      --ok-tint: #123328;
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+    overflow-x: hidden;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 18px;
+  }
+
+  /* Preview notice strip */
+  .preview-strip {
+    background: var(--ink);
+    color: #fff;
+    font-size: 12px;
+    text-align: center;
+    padding: 7px 12px;
+    letter-spacing: -0.01em;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .preview-strip { background: #1D3147; color: #DCE7F3; }
+  }
+
+  /* Sticky top bar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: color-mix(in srgb, var(--surface) 92%, transparent);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    font-family: var(--font-display);
+    font-size: 22px;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-mark {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: inline-block;
+  }
+  .top-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0 14px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .top-cta:active { transform: scale(0.97); background: var(--accent-dark); }
+
+  /* Hero */
+  .hero {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 24px;
+  }
+  .hero-media {
+    position: relative;
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #1A2B3E;
+  }
+  .hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+    display: block;
+  }
+  .hero-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(15,34,56,0.08) 0%, rgba(15,34,56,0.72) 100%);
+  }
+  .hero-copy {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+    color: #fff;
+  }
+  .hero-copy h1 {
+    font-family: var(--font-display);
+    font-size: clamp(26px, 6.2vw, 40px);
+    line-height: 1.18;
+    font-weight: 400;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+    margin-bottom: 6px;
+  }
+  .hero-copy p {
+    font-size: clamp(13px, 3.4vw, 16px);
+    color: rgba(255,255,255,0.92);
+    max-width: 560px;
+  }
+
+  /* Trust bar */
+  .trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .trust-cell {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 8px;
+    text-align: center;
+  }
+  .trust-num {
+    font-family: var(--font-display);
+    font-size: 20px;
+    color: var(--accent);
+    line-height: 1.15;
+  }
+  .trust-label {
+    font-size: 11.5px;
+    color: var(--ink-soft);
+    margin-top: 3px;
+    word-break: keep-all;
+  }
+
+  @media (max-width: 480px) {
+    .trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  /* Section */
+  section {
+    padding: 28px 0 4px;
+  }
+  .sec-title {
+    font-family: var(--font-display);
+    font-size: clamp(22px, 5vw, 28px);
+    font-weight: 400;
+    color: var(--ink);
+    margin-bottom: 6px;
+    line-height: 1.25;
+  }
+  .sec-sub {
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin-bottom: 16px;
+    word-break: keep-all;
+  }
+
+  /* Calculator */
+  .calc-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+  .seg-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .seg-btn {
+    min-height: 44px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink-soft);
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.15s ease;
+  }
+  .seg-btn.active {
+    background: var(--accent-tint);
+    border-color: var(--accent);
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .slider-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 8px;
+  }
+  .slider-head span { font-size: 14px; color: var(--ink-soft); font-weight: 600; }
+  .slider-head strong { font-family: var(--font-display); font-size: 26px; color: var(--ink); font-weight: 400; }
+
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--accent);
+    height: 28px;
+    cursor: pointer;
+  }
+  .range-marks {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--ink-mute);
+    margin-bottom: 18px;
+  }
+
+  .calc-result {
+    background: var(--accent-tint);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .calc-price-label { font-size: 13px; color: var(--ink-soft); }
+  .calc-price {
+    font-family: var(--font-display);
+    font-size: 30px;
+    color: var(--accent);
+    font-weight: 400;
+    line-height: 1.1;
+  }
+  .calc-note {
+    font-size: 12px;
+    color: var(--ink-mute);
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* Before / After showcase */
+  .ba-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+  .ba-tab {
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink-soft);
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .ba-tab.active {
+    background: var(--ink);
+    color: var(--surface);
+    border-color: var(--ink);
+  }
+  .ba-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .ba-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    position: relative;
+  }
+  .ba-box img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+  }
+  .ba-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    background: rgba(15,34,56,0.82);
+    color: #fff;
+  }
+  .ba-badge.after {
+    background: var(--ok);
+  }
+  .ba-caption {
+    font-size: 13px;
+    color: var(--ink-soft);
+    margin-top: 10px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+
+  /* Scope grid */
+  .scope-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .scope-item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px;
+  }
+  .scope-item h3 {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 5px;
+  }
+  .scope-item p {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    word-break: keep-all;
+  }
+  @media (min-width: 720px) {
+    .scope-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+
+  /* Promise strip */
+  .promise-list {
+    display: grid;
+    gap: 10px;
+  }
+  .promise-row {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .promise-num {
+    font-family: var(--font-display);
+    font-size: 20px;
+    color: var(--accent);
+    line-height: 1.2;
+    min-width: 26px;
+  }
+  .promise-row strong {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 2px;
+  }
+  .promise-row span {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    word-break: keep-all;
+  }
+
+  /* Reviews */
+  .review-grid {
+    display: grid;
+    gap: 10px;
+  }
+  @media (min-width: 720px) {
+    .review-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .review-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .stars { color: #F59E0B; font-size: 14px; letter-spacing: 1px; margin-bottom: 6px; }
+  .review-text { font-size: 14px; color: var(--ink); word-break: keep-all; line-height: 1.55; }
+  .review-meta { font-size: 12px; color: var(--ink-mute); font-weight: 600; }
+
+  /* Regions */
+  .region-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px;
+  }
+  .chip-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .chip {
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-weight: 500;
+  }
+  .chip.home {
+    background: var(--accent-tint);
+    border-color: var(--accent);
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  /* FAQ */
+  .faq-list { display: grid; gap: 8px; }
+  .faq-item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .faq-q {
+    width: 100%;
+    text-align: left;
+    min-height: 52px;
+    padding: 12px 16px;
+    font-size: 14.5px;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .faq-a {
+    display: none;
+    padding: 0 16px 14px;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    word-break: keep-all;
+  }
+  .faq-item.open .faq-a { display: block; }
+  .faq-item.open .faq-plus { transform: rotate(45deg); }
+  .faq-plus { font-size: 20px; color: var(--ink-mute); transition: transform 0.15s ease; }
+
+  /* Footer */
+  footer {
+    margin-top: 32px;
+    padding: 20px 18px 28px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+    color: var(--ink-mute);
+    text-align: center;
+    line-height: 1.7;
+  }
+  .edit-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 18px;
+    margin-top: 12px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 13.5px;
+  }
+
+  /* Commercial / Regular cleaning card */
+  .biz-card {
+    background: linear-gradient(135deg, #0F2238 0%, #193A5C 100%);
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+  .biz-card h3 {
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 6px;
+    line-height: 1.25;
+  }
+  .biz-card > p {
+    font-size: 13.5px;
+    color: rgba(255,255,255,0.86);
+    margin-bottom: 14px;
+    word-break: keep-all;
+  }
+  .biz-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .biz-item {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 12px;
+    padding: 12px;
+  }
+  .biz-item strong {
+    display: block;
+    font-size: 14px;
+    color: #fff;
+    margin-bottom: 3px;
+  }
+  .biz-item span {
+    font-size: 12.5px;
+    color: rgba(255,255,255,0.82);
+    line-height: 1.4;
+    display: block;
+  }
+  .biz-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 10px;
+    background: #fff;
+    color: #0F2238;
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  /* AI Fact Sheet Table */
+  .fact-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    font-size: 13.5px;
+  }
+  .fact-table th, .fact-table td {
+    padding: 11px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  .fact-table tr:last-child th, .fact-table tr:last-child td { border-bottom: none; }
+  .fact-table th {
+    width: 30%;
+    min-width: 96px;
+    background: var(--bg);
+    color: var(--ink-soft);
+    font-weight: 700;
+  }
+  .fact-table td { color: var(--ink); word-break: keep-all; }
+
+  .region-group + .region-group { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .region-group-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  /* Bottom sticky CTA */
+  .bottom-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 30;
+    background: color-mix(in srgb, var(--surface) 95%, transparent);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--line);
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  }
+  .bottom-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 8px;
+  }
+  .btn-secondary, .btn-primary {
+    min-height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .btn-secondary {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    color: var(--ink);
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+  }
+  .btn-primary:active { background: var(--accent-dark); transform: scale(0.98); }
+  .btn-secondary:active { transform: scale(0.98); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="brand-mark"></span>빛내드림</div>
+    <a class="top-cta" href="tel:01046141109">견적 전화 상담</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-media">
+    <img src="hero.jpg" alt="빛내드림 청소팀 현장 이미지">
+    <div class="hero-scrim"></div>
+    <div class="hero-copy">
+      <h1>기장 입주청소 기준,<br>부산 전 지역까지 갑니다.</h1>
+      <p>기장읍·일광·정관·장안 거점 · 부산 16개 구·군과 양산·울산까지. 독일산 친환경 세제와 사전 협의 원칙으로 입주·이사·상가·정기청소를 책임집니다.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-cell">
+        <div class="trust-num">4.9</div>
+        <div class="trust-label">당근 평점 · 후기 16</div>
+      </div>
+      <div class="trust-cell">
+        <div class="trust-num">5.0</div>
+        <div class="trust-label">짐싸 평점 · 후기 7</div>
+      </div>
+      <div class="trust-cell">
+        <div class="trust-num">49명</div>
+        <div class="trust-label">당근 동네 단골</div>
+      </div>
+      <div class="trust-cell">
+        <div class="trust-num">0건</div>
+        <div class="trust-label">임의 추가금 청구</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- Interactive Estimate Calculator -->
+  <section id="estimate">
+    <h2 class="sec-title">1초 예상 견적 확인</h2>
+    <p class="sec-sub">공급(분양) 평수를 움직여 기본 예상 금액을 바로 확인해 보세요.</p>
+    <div class="calc-card">
+      <div class="seg-row" role="tablist" aria-label="청소 종류">
+        <button class="seg-btn active" data-type="movein" onclick="setType('movein')">입주·이사청소</button>
+        <button class="seg-btn" data-type="studio" onclick="setType('studio')">원룸·오피스텔</button>
+        <button class="seg-btn" data-type="store" onclick="setType('store')">상가·사무실</button>
+      </div>
+      <div class="slider-head">
+        <span>공급 평수 기준</span>
+        <strong id="pyLabel">34평</strong>
+      </div>
+      <input type="range" id="pyRange" min="8" max="55" value="34" step="1" oninput="updateCalc()">
+      <div class="range-marks">
+        <span>8평</span>
+        <span>24평</span>
+        <span>34평</span>
+        <span>55평</span>
+      </div>
+      <div class="calc-result">
+        <div>
+          <div class="calc-price-label" id="calcSub">입주·이사청소 기본 예상가 (평당 13,000원~)</div>
+          <div class="calc-price" id="calcPrice">442,000원~</div>
+        </div>
+        <a class="top-cta" href="tel:01046141109" style="min-height:44px;padding:0 18px;">정확한 견적 문의</a>
+      </div>
+      <div class="calc-note" id="calcNote">
+        기본 기준가: 10평 이하 20만 원~ · 11~20평 25만 원~ · 21평 이상 평당 13,000원~ (변동 가능)<br>
+        * 현장 오염도·구축 여부·추가 작업(외창, 곰팡이, 스티커 제거 등) 확인 후 작업 전 사전 협의합니다.
+      </div>
+    </div>
+  </section>
+
+  <!-- Real Before / After -->
+  <section id="cases">
+    <h2 class="sec-title">실제 작업 전·후 사진 (10종)</h2>
+    <p class="sec-sub">가정집 입주·이사청소부터 상가 주방·바닥 왁스 코팅·옥상까지, 실제 5개 현장 사진입니다.</p>
+    <div class="ba-tabs" role="tablist">
+      <button class="ba-tab active" data-case="stove" onclick="setCase('stove')">가스레인지</button>
+      <button class="ba-tab" data-case="hood" onclick="setCase('hood')">후드 필터</button>
+      <button class="ba-tab" data-case="window" onclick="setCase('window')">창틀 곰팡이</button>
+      <button class="ba-tab" data-case="sink" onclick="setCase('sink')">세면대 황변</button>
+      <button class="ba-tab" data-case="shower" onclick="setCase('shower')">샤워 선반·배수구</button>
+      <button class="ba-tab" data-case="bath" onclick="setCase('bath')">욕실 전체</button>
+      <button class="ba-tab" data-case="wax" onclick="setCase('wax')">상가 바닥 왁스</button>
+      <button class="ba-tab" data-case="storeHood" onclick="setCase('storeHood')">상가 주방 후드</button>
+      <button class="ba-tab" data-case="storeFloor" onclick="setCase('storeFloor')">상가 주방 바닥</button>
+      <button class="ba-tab" data-case="roof" onclick="setCase('roof')">상가 옥상</button>
+    </div>
+    <div class="ba-grid">
+      <div class="ba-box">
+        <span class="ba-badge">청소 전</span>
+        <img id="imgBefore" src="stove-before.jpg" alt="청소 전 사진">
+      </div>
+      <div class="ba-box">
+        <span class="ba-badge after">청소 후</span>
+        <img id="imgAfter" src="stove-after.jpg" alt="청소 후 사진">
+      </div>
+    </div>
+    <div class="ba-caption" id="caseCaption">
+      [기장 에코하임 22평 이사청소] 눌어붙은 기름때와 탄 자국을 전용 세제로 불려 상판과 화구 주변까지 말끔하게 복원했습니다.
+    </div>
+  </section>
+
+  <!-- Scope -->
+  <section id="scope">
+    <h2 class="sec-title">기본 포함 청소 범위</h2>
+    <p class="sec-sub">따로 추가금을 받지 않는 빛내드림 기본 작업 기준입니다.</p>
+    <div class="scope-grid">
+      <div class="scope-item">
+        <h3>주방 정밀 세척</h3>
+        <p>가스레인지·인덕션, 후드 필터 탈거 세척, 상·하부장 내외부, 벽타일 기름때 제거</p>
+      </div>
+      <div class="scope-item">
+        <h3>창틀·유리·방충망</h3>
+        <p>내부 유리창, 이중창 창틀 레일 분진·곰팡이 세척, 걸레받이 정밀 청소</p>
+      </div>
+      <div class="scope-item">
+        <h3>욕실·배수구 살균</h3>
+        <p>배수구·환풍기 탈거 세척, 세면대·변기·수전 물때 제거, 바닥·타일 세정</p>
+      </div>
+      <div class="scope-item">
+        <h3>수납장·마무리</h3>
+        <p>서랍 탈거 후 먼지 제거, 독일산 친환경 세제 사용, 마무리 피톤치드 분사 서비스</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promises -->
+  <section>
+    <h2 class="sec-title">빛내드림이 지키는 3가지</h2>
+    <div class="promise-list">
+      <div class="promise-row">
+        <div class="promise-num">01</div>
+        <div>
+          <strong>사전 협의 없는 현장 추가금 없음</strong>
+          <span>심한 곰팡이·폐기물·외부창 등 기본 범위 외 작업만 시작 전에 먼저 설명드리고 동의 후 진행합니다.</span>
+        </div>
+      </div>
+      <div class="promise-row">
+        <div class="promise-num">02</div>
+        <div>
+          <strong>독일산 친환경 세제 사용</strong>
+          <span>아이와 반려동물이 생활할 공간이기에 자극이 적은 친환경 세제를 사용합니다.</span>
+        </div>
+      </div>
+      <div class="promise-row">
+        <div class="promise-num">03</div>
+        <div>
+          <strong>현장 검수 및 사진 공유</strong>
+          <span>완료 후 고객님과 함께 검수하며, 비대면 시 전·후 사진을 꼼꼼히 보내 드립니다.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews">
+    <h2 class="sec-title">실제 고객 후기</h2>
+    <p class="sec-sub">당근·짐싸에 고객님들이 직접 남겨 주신 실제 리뷰입니다.</p>
+    <div class="review-grid">
+      <div class="review-card">
+        <div>
+          <div class="stars">★★★★★ 5.0</div>
+          <p class="review-text">“입주청소는 여기에요!!! 사장님 혹시 결벽증있으신가?^^ 이사를 많이 다녔는데 여기가 1등입니다”</p>
+        </div>
+        <div class="review-meta">실제 이용 고객 · 짐싸 5.0 (2026.11)</div>
+      </div>
+      <div class="review-card">
+        <div>
+          <div class="stars">★★★★★ 5.0</div>
+          <p class="review-text">“청소 전엔 뭔가 회색빛이었다면 청소 후는 엄청 선명해졌습니다. 제가 못 본 하자도 잘 찾아주셔서 감사해요! 가격도 정말 합리적이라 지인들한테도 추천해주려구요.”</p>
+        </div>
+        <div class="review-meta">부산 남구 우암동 고객 · 짐싸 5.0 (2026.12)</div>
+      </div>
+      <div class="review-card">
+        <div>
+          <div class="stars">★★★★★ 5.0</div>
+          <p class="review-text">“젊은 사장님 부부가 되게 친절하고 성실하게 보여서 믿음이 갔습니다. 여태껏 다른 업체도 이용해 본 경험 있는데 여기가 찐이네요 강추합니다!!”</p>
+        </div>
+        <div class="review-meta">삐미새님 · 기장군 일광읍 (당근 5.0)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Commercial & Regular Cleaning -->
+  <section id="commercial">
+    <h2 class="sec-title">상가·사무실·정기청소</h2>
+    <p class="sec-sub">기장·부산 부동산과 상가 사장님들께 꾸준히 찾는 상업 공간 청소 서비스입니다.</p>
+    <div class="biz-card">
+      <h3>오픈 전 대청소부터<br>매월 정기 관리까지 한 번에</h3>
+      <p>세금계산서·현금영수증·카드 결제 가능. 작업 전·후 사진으로 완료 보고를 깔끔하게 드립니다.</p>
+      <div class="biz-grid">
+        <div class="biz-item">
+          <strong>상가·사무실 대청소</strong>
+          <span>인테리어·준공 후 분진 제거, 오픈 전 내부 전체 정밀 세척</span>
+        </div>
+        <div class="biz-item">
+          <strong>바닥 왁스·코팅</strong>
+          <span>식당·상가 바닥 기계 세척 및 광택·논슬립 왁스 코팅</span>
+        </div>
+        <div class="biz-item">
+          <strong>정기청소 맞춤 계약</strong>
+          <span>주 1회·격주·월 단위 상가·사무실·숙박업 정기 관리</span>
+        </div>
+        <div class="biz-item">
+          <strong>부동산·인테리어 협업</strong>
+          <span>공실 입퇴실 청소 및 마감 일정에 맞춘 빠른 일정 배정</span>
+        </div>
+      </div>
+      <a class="biz-cta" href="tel:01046141109">상가·정기청소 상담하기</a>
+    </div>
+  </section>
+
+  <!-- Service areas -->
+  <section id="area">
+    <h2 class="sec-title">기장 거점 · 부산 전역 출동</h2>
+    <p class="sec-sub">기장군을 거점으로 해운대·남구·금정 등 동부산과 부산 전 지역, 양산·울산까지 방문합니다.</p>
+    <div class="region-card">
+      <div class="region-group">
+        <div class="region-group-title">핵심 거점 (기장군 전 지역)</div>
+        <div class="chip-wrap">
+          <span class="chip home">기장읍</span>
+          <span class="chip home">일광읍</span>
+          <span class="chip home">정관읍</span>
+          <span class="chip home">장안읍</span>
+          <span class="chip home">철마면</span>
+        </div>
+      </div>
+      <div class="region-group">
+        <div class="region-group-title">동부산 인접 빠른 출동</div>
+        <div class="chip-wrap">
+          <span class="chip">해운대구</span>
+          <span class="chip">수영구</span>
+          <span class="chip">남구</span>
+          <span class="chip">금정구</span>
+          <span class="chip">동래구</span>
+        </div>
+      </div>
+      <div class="region-group">
+        <div class="region-group-title">부산 전 지역 · 양산 · 울산</div>
+        <div class="chip-wrap">
+          <span class="chip">연제구</span>
+          <span class="chip">부산진구</span>
+          <span class="chip">강서구</span>
+          <span class="chip">사상구</span>
+          <span class="chip">사하구</span>
+          <span class="chip">북구</span>
+          <span class="chip">서구</span>
+          <span class="chip">동구</span>
+          <span class="chip">중구</span>
+          <span class="chip">영도구</span>
+          <span class="chip">양산</span>
+          <span class="chip">울산</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI / Search Fact Summary -->
+  <section id="info">
+    <h2 class="sec-title">한눈에 보는 업체 정보</h2>
+    <p class="sec-sub">고객님과 검색엔진·AI가 정확하게 확인할 수 있는 빛내드림 공식 정보입니다.</p>
+    <table class="fact-table">
+      <tr><th>상호</th><td>빛내드림 (당근명: 빛내드림부부청소)</td></tr>
+      <tr><th>거점 주소</th><td>부산광역시 기장군 기장읍 기장대로 495</td></tr>
+      <tr><th>출동 지역</th><td>기장군 전 지역 거점 · 부산 16개 구·군 · 양산 · 울산</td></tr>
+      <tr><th>주요 서비스</th><td>입주청소, 이사청소, 원룸·오피스텔, 상가·사무실 대청소, 정기청소, 바닥 왁스 코팅</td></tr>
+      <tr><th>견적 기준</th><td>10평 이하 20만 원~ · 11~20평 25만 원~ · 21평 이상 평당 13,000원~ (현장 상태별 변동 가능)</td></tr>
+      <tr><th>세제·원칙</th><td>독일산 친환경 세제 사용 · 사전 협의 없는 임의 추가금 없음 · 마무리 피톤치드 분사 서비스</td></tr>
+      <tr><th>결제·증빙</th><td>카드결제 · 계좌이체 · 현금영수증 · 세금계산서 발행 가능</td></tr>
+      <tr><th>실제 평점</th><td>당근 4.9 (후기 16건 · 단골 49명) / 짐싸 5.0 (후기 7건)</td></tr>
+      <tr><th>상담 전화</th><td><a href="tel:01046141109" style="color:var(--accent);font-weight:700;">010-4614-1109</a></td></tr>
+    </table>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h2 class="sec-title">자주 묻는 질문</h2>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>현장에서 추가요금이 나오나요?</span>
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-a">사전 협의 없는 임의 추가금은 절대 없습니다. 기본 범위 외의 심한 곰팡이, 폐기물 처리, 외부 유리창 등은 작업 전 먼저 안내드리고 동의하실 때만 진행합니다.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>전용면적과 공급면적 중 어떤 평수로 문의하나요?</span>
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-a">청소 견적은 공급(분양) 평수 기준입니다. 예를 들어 국민평형 전용 84㎡는 공급 약 33~34평 기준으로 안내해 드립니다.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>새집증후군 시공도 따로 해 주시나요?</span>
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-a">전문 코팅·오존 시공은 별도로 하지 않으며, 효과가 확실한 셀프 베이크아웃 방법을 솔직하게 안내해 드리고 입주청소 마무리 시 피톤치드 분사는 서비스로 챙겨 드립니다.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>상가·사무실 정기청소도 가능한가요?</span>
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-a">네, 상가 오픈 전 대청소부터 바닥 왁스 코팅, 정기 관리까지 현장 규모와 주기에 맞춰 상담해 드립니다.</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <strong>빛내드림</strong> · 부산광역시 기장군 기장읍 기장대로 495<br>
+  입주청소 · 이사청소 · 상가청소 · 정기관리 · 카드/계좌이체/세금계산서 가능
+</footer>
+
+<div class="bottom-bar">
+  <div class="bottom-inner">
+    <a class="btn-secondary" href="https://www.daangn.com/kr/local-profile/18903214/">당근 후기 보기</a>
+    <a class="btn-primary" href="tel:01046141109">전화 상담하기</a>
+  </div>
+</div>
+
+<script>
+  const cases = {
+    stove: {
+      before: 'stove-before.jpg',
+      after: 'stove-after.jpg',
+      caption: '[기장 에코하임 22평 이사청소] 눌어붙은 기름때와 탄 자국을 전용 세제로 불려 상판과 화구 주변까지 말끔하게 복원했습니다.'
+    },
+    hood: {
+      before: 'hood-before.jpg',
+      after: 'hood-after.jpg',
+      caption: '[기장 에코하임 22평 이사청소] 누렇게 쌓인 레인지 후드 필터와 벽타일을 분리 세척해 끈적임을 말끔히 제거했습니다.'
+    },
+    window: {
+      before: 'window-before.jpg',
+      after: 'window-after.jpg',
+      caption: '[기장 에코하임 22평 이사청소] 이중창 레일 안쪽에 낀 먼지와 곰팡이를 틈새 브러시와 세정으로 깔끔하게 정리했습니다.'
+    },
+    sink: {
+      before: 'sink-before.jpg',
+      after: 'sink-after.jpg',
+      caption: '[기장 이진캐스빌 화장실 청소] 누렇게 착색된 세면대 물때와 녹 자국을 깨끗하게 제거해 새것처럼 복원했습니다.'
+    },
+    shower: {
+      before: 'shower-before.jpg',
+      after: 'shower-after.jpg',
+      caption: '[기장 이진캐스빌 화장실 청소] 샤워기 선반과 길쭉한 트렌치 배수구 안쪽 물때·오염을 꼼꼼하게 세척했습니다.'
+    },
+    bath: {
+      before: 'bath-all-before.jpg',
+      after: 'bath-all-after.jpg',
+      caption: '[기장 이진캐스빌 화장실 청소] 바닥 타일·변기·세면대·샤워부스 전체를 깔끔하게 세정해 톤이 확 밝아졌습니다.'
+    },
+    wax: {
+      before: 'wax-before.jpg',
+      after: 'wax-after.jpg',
+      caption: '[양산 식당 상가 바닥] 찌든 타일 오염을 회전 기계 세척으로 벗겨내고 광택·논슬립 왁스 코팅으로 마감했습니다.'
+    },
+    storeHood: {
+      before: 'store-hood-before.jpg',
+      after: 'store-hood-after.jpg',
+      caption: '[기장 일광 상가 주방] 누렇게 낀 업소용 후드 내부 기름때를 말끔히 제거해 스테인리스 광택을 되살렸습니다.'
+    },
+    storeFloor: {
+      before: 'store-floor-before.jpg',
+      after: 'store-floor-after.jpg',
+      caption: '[기장 일광 상가 주방] 미끄럽고 찌든 주방 바닥 타일을 기계 세척해 위생적이고 쾌적한 동선으로 복구했습니다.'
+    },
+    roof: {
+      before: 'roof-before.jpg',
+      after: 'roof-after.jpg',
+      caption: '[기장 상가 옥상 청소] 낙엽과 고인 흙탕물·찌든 오염을 말끔하게 정리해 상가 옥상을 쾌적하게 복구했습니다.'
+    }
+  };
+
+  let currentType = 'movein';
+
+  function setType(t) {
+    currentType = t;
+    document.querySelectorAll('.seg-btn').forEach(b => b.classList.toggle('active', b.dataset.type === t));
+    const range = document.getElementById('pyRange');
+    if (t === 'studio' && Number(range.value) > 20) range.value = 12;
+    if (t === 'movein' && Number(range.value) < 20) range.value = 34;
+    updateCalc();
+  }
+
+  function updateCalc() {
+    const py = Number(document.getElementById('pyRange').value);
+    document.getElementById('pyLabel').textContent = py + '평';
+    let price = 0;
+    let sub = '';
+    if (currentType === 'store') {
+      price = py <= 10 ? 200000 : py <= 20 ? 250000 : py * 13000;
+      sub = '상가·사무실 기본 예상가 (오염도·바닥 작업 별도)';
+    } else {
+      const prefix = currentType === 'studio' ? '원룸·오피스텔' : '입주·이사청소';
+      if (py <= 10) {
+        price = 200000;
+        sub = prefix + ' 기본 예상가 (10평 이하)';
+      } else if (py <= 20) {
+        price = 250000;
+        sub = prefix + ' 기본 예상가 (20평 이하)';
+      } else {
+        price = py * 13000;
+        sub = prefix + ' 기본 예상가 (평당 13,000원~)';
+      }
+    }
+    price = Math.round(price / 1000) * 1000;
+    document.getElementById('calcSub').textContent = sub;
+    document.getElementById('calcPrice').textContent = price.toLocaleString('ko-KR') + '원~';
+  }
+
+  function setCase(key) {
+    document.querySelectorAll('.ba-tab').forEach(b => b.classList.toggle('active', b.dataset.case === key));
+    document.getElementById('imgBefore').src = cases[key].before;
+    document.getElementById('imgAfter').src = cases[key].after;
+    document.getElementById('caseCaption').textContent = cases[key].caption;
+  }
+
+  function toggleFaq(btn) {
+    btn.parentElement.classList.toggle('open');
+  }
+
+  updateCalc();
+</script>
+</body>
+</html>
